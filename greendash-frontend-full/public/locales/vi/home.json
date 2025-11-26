@@ -1,0 +1,391 @@
+{
+  "hero": {
+    "title": "GreenDash",
+    "subtitle": "Trao quyền cho Di chuyển Đô thị Bền vững",
+    "description": "Tham gia tương lai của giao thông thân thiện với môi trường với nền tảng staking sáng tạo của chúng tôi. Kiếm phần thưởng trong khi đóng góp cho một hành tinh xanh hơn.",
+    "cta": "Bắt đầu",
+    "ctaPrimary": "Bắt đầu",
+    "learnMore": "Tìm hiểu thêm"
+  },
+  "staking": {
+    "title": "Staking cho Tương lai Xanh hơn",
+    "subtitle": "Đầu tư vào di chuyển bền vững và kiếm phần thưởng hàng ngày. Các gói staking của chúng tôi mang lại lợi nhuận cạnh tranh trong khi hỗ trợ các sáng kiến giao thông thân thiện với môi trường.",
+    "investmentPackages": "Gói Đầu tư",
+    "egd": "EGD",
+    "usdt": "USDT",
+    "dailyReturn": "Lợi nhuận Hàng ngày",
+    "totalEarning": "Tổng Thu nhập",
+    "initialTokenPrice": "Giá Token Ban đầu:",
+    "investmentNote": "Số tiền đầu tư và lợi nhuận phụ thuộc vào điều kiện thị trường và hiệu suất nền tảng."
+  },
+  "benefits": {
+    "title": "Tại sao Chọn GreenDash?",
+    "subtitle": "Khám phá những lợi thế khi tham gia hệ sinh thái di chuyển bền vững của chúng tôi",
+    "benefit1": {
+      "title": "Phần thưởng Hàng ngày",
+      "description": "Kiếm lợi nhuận hàng ngày nhất quán từ token đã stake"
+    },
+    "benefit2": {
+      "title": "Thân thiện với Môi trường",
+      "description": "Hỗ trợ các sáng kiến giao thông bền vững"
+    },
+    "benefit3": {
+      "title": "Nền tảng An toàn",
+      "description": "Được xây dựng với công nghệ blockchain tiên tiến"
+    },
+    "benefit4": {
+      "title": "Định hướng Cộng đồng",
+      "description": "Tham gia cộng đồng ngày càng lớn của các nhà đầu tư có ý thức về môi trường"
+    }
+  },
+  "affiliateRanks": {
+    "title": "Cấp bậc Tiếp thị Liên kết & Phần thưởng",
+    "subtitle": "Mở khóa phần thưởng cao hơn và lợi ích độc quyền khi bạn leo lên các cấp bậc",
+    "volumeRequired": "Khối lượng Yêu cầu (Chân yếu)",
+    "reward": "Phần thưởng",
+    "bronze": {
+      "title": "Cấp bậc Đồng",
+      "requirements": "Giới thiệu trực tiếp: 5 | Khối lượng nhóm: $1,000",
+      "benefits": [
+        "5% hoa hồng trên giới thiệu trực tiếp",
+        "2% hoa hồng trên khối lượng nhóm",
+        "Truy cập hỗ trợ cơ bản"
+      ]
+    },
+    "silver": {
+      "title": "Cấp bậc Bạc",
+      "requirements": "Giới thiệu trực tiếp: 15 | Khối lượng nhóm: $5,000",
+      "benefits": [
+        "7% hoa hồng trên giới thiệu trực tiếp",
+        "3% hoa hồng trên khối lượng nhóm",
+        "Truy cập hỗ trợ ưu tiên",
+        "Phần thưởng hàng tháng"
+      ]
+    },
+    "gold": {
+      "title": "Cấp bậc Vàng",
+      "requirements": "Giới thiệu trực tiếp: 30 | Khối lượng nhóm: $15,000",
+      "benefits": [
+        "10% hoa hồng trên giới thiệu trực tiếp",
+        "4% hoa hồng trên khối lượng nhóm",
+        "Truy cập hỗ trợ VIP",
+        "Phần thưởng hàng tháng",
+        "Truy cập sự kiện độc quyền"
+      ]
+    },
+    "platinum": {
+      "title": "Cấp bậc Bạch kim",
+      "requirements": "Giới thiệu trực tiếp: 50 | Khối lượng nhóm: $50,000",
+      "benefits": [
+        "12% hoa hồng trên giới thiệu trực tiếp",
+        "5% hoa hồng trên khối lượng nhóm",
+        "Hỗ trợ VIP 24/7",
+        "Phần thưởng hàng tháng",
+        "Truy cập sự kiện độc quyền",
+        "Quản lý tài khoản cá nhân"
+      ]
+    },
+    "diamond": {
+      "title": "Cấp bậc Kim cương",
+      "requirements": "Giới thiệu trực tiếp: 100 | Khối lượng nhóm: $100,000",
+      "benefits": [
+        "15% hoa hồng trên giới thiệu trực tiếp",
+        "6% hoa hồng trên khối lượng nhóm",
+        "Hỗ trợ VIP 24/7",
+        "Phần thưởng hàng tháng",
+        "Truy cập sự kiện độc quyền",
+        "Quản lý tài khoản cá nhân",
+        "Chương trình phần thưởng tùy chỉnh"
+      ]
+    },
+    "howItWorks": {
+      "title": "Cách thức Hoạt động",
+      "point1": "Khối lượng được tính toán dựa trên chân yếu hơn để đảm bảo tăng trưởng cân bằng",
+      "point2": "Cấp bậc được đạt được dần dần khi bạn đạt được các cột mốc khối lượng",
+      "point3": "Phần thưởng bao gồm tiền thưởng hoặc các mặt hàng xa xỉ như xe điện",
+      "point4": "Cấp bậc cao hơn mở khóa phần thưởng tốt hơn và các lợi ích bổ sung"
+    },
+    "benefits": {
+      "title": "Lợi ích",
+      "point1": "Phần thưởng ngay lập tức khi đạt yêu cầu cấp bậc",
+      "point2": "Các mặt hàng xa xỉ như xe điện từ BYD",
+      "point3": "Phần thưởng du lịch bao gồm các chuyến đi quốc tế và xa xỉ",
+      "point4": "Tiền thưởng từ $500 đến $100,000"
+    },
+    "cta": {
+      "title": "Sẵn sàng Bắt đầu Kiếm tiền?",
+      "subtitle": "Tham gia GreenDash ngay hôm nay và bắt đầu xây dựng mạng lưới tiếp thị liên kết để mở khóa những phần thưởng tuyệt vời này.",
+      "button": "Bắt đầu Ngay"
+    }
+  },
+  "conclusion": {
+    "title": "Sẵn sàng Bắt đầu Hành trình Xanh của bạn?",
+    "subtitle": "Tham gia hàng nghìn người dùng đã kiếm phần thưởng trong khi tạo tác động tích cực đến môi trường",
+    "cta": "Bắt đầu Ngay bây giờ",
+    "button": "Bắt đầu với GreenDash"
+  },
+  "growthOpportunity": {
+    "title": "Cơ hội Tăng trưởng Khổng lồ",
+    "subtitle": "Thị trường di chuyển đô thị đang trải qua sự tăng trưởng chưa từng có, và GreenDash được định vị để chiếm một phần đáng kể",
+    "marketCap": "Vốn hóa Thị trường",
+    "ridesPerDay": "Chuyến đi mỗi Ngày",
+    "ridesPerYear": "Chuyến đi mỗi Năm",
+    "marketCapture": "GreenDash nhắm đến việc chiếm 5% thị trường khổng lồ này, đại diện cho cơ hội $8.5B",
+    "growthComparison": {
+      "title": "So sánh Tăng trưởng: Uber vs GreenDash",
+      "uberExample": {
+        "title": "Ví dụ Uber",
+        "initialInvestment": "Đầu tư Ban đầu",
+        "initialValue": "$1,000",
+        "tokenAmount": "1,000 token với giá $1 mỗi token",
+        "currentValue": "Giá trị Hiện tại",
+        "currentAmount": "$170,000",
+        "marketCap": "Vốn hóa thị trường: $170B",
+        "totalReturn": "Tổng Lợi nhuận",
+        "returnAmount": "170,000%"
+      },
+      "greenDashAdvantage": {
+        "title": "Lợi thế GreenDash",
+        "competitiveAdvantages": "Lợi thế Cạnh tranh",
+        "advantage1": "Phí tài xế thấp hơn (10% vs 20-30%)",
+        "advantage2": "Tập trung vào xe điện để bền vững",
+        "advantage3": "Chia sẻ lợi nhuận dựa trên token với cộng đồng",
+        "advantage4": "Cấu trúc quản trị phi tập trung",
+        "initialTokenPrice": "Giá Token Ban đầu",
+        "tokenPrice": "$0.01",
+        "startingPoint": "Điểm khởi đầu cho nhà đầu tư sớm",
+        "growthPotential": "Tiềm năng Tăng trưởng",
+        "potential": "Tương tự như quỹ đạo của Uber",
+        "marketCapture": "Nhắm đến 5% thị phần"
+      },
+      "disclaimer": "Hiệu suất trong quá khứ không đảm bảo kết quả trong tương lai. Đầu tư có rủi ro."
+    },
+    "whyMoreAttractive": {
+      "title": "Tại sao GreenDash Hấp dẫn hơn",
+      "subtitle": "Nền tảng của chúng tôi cung cấp những lợi thế đáng kể so với các dịch vụ chia sẻ xe truyền thống",
+      "lowerFees": "Phí Tài xế Thấp hơn",
+      "affordableFares": "Giá vé Phải chăng",
+      "profitSharing": "Chia sẻ Lợi nhuận",
+      "conclusion": "GreenDash kết hợp tiềm năng tăng trưởng của Uber với các thực hành bền vững và lợi ích cộng đồng, làm cho nó trở thành một cơ hội đầu tư hấp dẫn hơn."
+    },
+    "marketStats": {
+      "title": "Thống kê Thị trường",
+      "urbanMobility": {
+        "value": "$500B+",
+        "label": "Thị trường Di chuyển Đô thị",
+        "trend": "+15% hàng năm"
+      },
+      "evAdoption": {
+        "value": "25%",
+        "label": "Tỷ lệ Áp dụng EV",
+        "trend": "+8% hàng năm"
+      },
+      "sustainableTransport": {
+        "value": "$200B+",
+        "label": "Giao thông Bền vững",
+        "trend": "+20% hàng năm"
+      }
+    },
+    "uberComparison": {
+      "title": "Tại sao GreenDash vs Uber?",
+      "advantages": [
+        "Tỷ suất lợi nhuận cao hơn (25-30% vs 5-10%)",
+        "Mô hình kinh doanh bền vững",
+        "Hệ thống phần thưởng dựa trên token",
+        "Cấu trúc sở hữu cộng đồng",
+        "Chi phí vận hành thấp hơn",
+        "Mở rộng thị trường nhanh hơn"
+      ]
+    },
+    "disclaimer": "Hiệu suất trong quá khứ không đảm bảo kết quả trong tương lai. Đầu tư có rủi ro."
+  },
+  "marketOpportunity": {
+    "title": "Cơ hội Thị trường",
+    "subtitle": "Khám phá tiềm năng rộng lớn trong bối cảnh di chuyển đô thị đang phát triển",
+    "opportunities": [
+      {
+        "title": "Cách mạng Xe điện",
+        "description": "Áp dụng nhanh chóng EV tạo ra các giải pháp di chuyển mới",
+        "stats": "Thị trường tăng trưởng 25% hàng năm",
+        "trend": "Tăng lên"
+      },
+      {
+        "title": "Hạ tầng Thành phố Thông minh",
+        "description": "Các thành phố đầu tư vào hệ thống giao thông thông minh",
+        "stats": "Đầu tư $2.5T vào năm 2030",
+        "trend": "Tăng lên"
+      },
+      {
+        "title": "Giao thông Bền vững",
+        "description": "Nhu cầu ngày càng tăng về các lựa chọn di chuyển thân thiện với môi trường",
+        "stats": "40% người tiêu dùng thích các lựa chọn xanh",
+        "trend": "Tăng lên"
+      },
+      {
+        "title": "Giải pháp Di chuyển Vi mô",
+        "description": "Giao thông cuối cùng trở nên thiết yếu",
+        "stats": "Giá trị thị trường $200B vào năm 2030",
+        "trend": "Tăng lên"
+      }
+    ],
+    "marketStats": {
+      "title": "Thống kê Thị trường",
+      "values": [
+        { "value": "$500B+", "label": "Thị trường Di chuyển Đô thị" },
+        { "value": "25%", "label": "Tỷ lệ Tăng trưởng Hàng năm" },
+        { "value": "2.5B", "label": "Dân số Đô thị vào năm 2050" },
+        { "value": "$2.5T", "label": "Đầu tư Thành phố Thông minh" }
+      ],
+      "trends": [
+        { "label": "Áp dụng EV", "trend": "Tăng nhanh" },
+        { "label": "Bền vững", "trend": "Nhu cầu Tăng" },
+        { "label": "Công nghệ", "trend": "Tiến bộ Nhanh" },
+        { "label": "Đầu tư", "trend": "Dòng vào Mạnh" }
+      ]
+    },
+    "cta": "Khám phá Cơ hội"
+  },
+  "token": {
+    "title": "Token GREEN",
+    "subtitle": "Token tiện ích gốc cung cấp năng lượng cho hệ sinh thái GreenDash",
+    "tokenDetails": {
+      "symbol": "GREEN",
+      "totalSupply": "1,000,000,000",
+      "decimals": "18",
+      "price": "Giá hiện tại: $0.01"
+    },
+    "loading": "Đang tải thông tin token...",
+    "priceTBD": "Giá TBD",
+    "tokenUtilities": {
+      "title": "Tiện ích Token",
+      "stakeAndEarn": {
+        "title": "Stake & Kiếm tiền",
+        "description": "Khóa token GREEN để kiếm phần thưởng hàng ngày và tham gia vào sự tăng trưởng bền vững."
+      },
+      "governance": {
+        "title": "Quản trị",
+        "description": "Bỏ phiếu cho các đề xuất và giúp định hình tương lai của hệ sinh thái GreenDash."
+      },
+      "trade": {
+        "title": "Giao dịch",
+        "description": "Mua, bán hoặc hoán đổi token GREEN trên các sàn giao dịch phi tập trung lớn."
+      },
+      "supportGreenProjects": {
+        "title": "Hỗ trợ Dự án Xanh",
+        "description": "Tài trợ cho các sáng kiến thân thiện với môi trường và theo dõi tác động tích cực của bạn."
+      }
+    },
+    "cashback": {
+      "title": "Phần thưởng Cashback",
+      "directCashback": {
+        "title": "Cashback Trực tiếp",
+        "description": "Kiếm 15% số tiền đầu tư của mỗi giới thiệu trực tiếp. Ví dụ: Giới thiệu ai đó đầu tư $1,000, bạn nhận được $150 USDT ngay lập tức."
+      },
+      "networkCashback": {
+        "title": "Cashback Mạng lưới",
+        "description": "Kiếm phần trăm phí được tạo ra từ các khoản đầu tư trong mạng lưới giới thiệu của bạn, lên đến 9 cấp độ sâu (7.5, 4%, 3%, 2.5%, 2%, 1%, 0.75%, 0.5%). Ví dụ: Giới thiệu cấp 3 tạo ra $10,000, bạn kiếm được $400 USDT."
+      },
+      "universalCashback": {
+        "title": "Cashback Toàn cầu",
+        "description": "10% phí từ TẤT CẢ các khoản đầu tư trong nền tảng được phân phối cho tất cả người nắm giữ token EGD. Ví dụ: $1,000,000 phí = $100,000 chia sẻ cho người nắm giữ."
+      },
+      "performanceCashback": {
+        "title": "Cashback Hiệu suất",
+        "description": "Tăng thu nhập của bạn bằng cách đạt được mục tiêu đầu tư hoặc khối lượng chuyến đi. Hàng tuần: $10,000 = $100 USDT, $50,000 = $500 USDT. Hàng tháng: $100,000 = $1,000 USDT."
+      },
+      "viralCashback": {
+        "title": "Cashback Viral",
+        "description": "Kiếm thêm cashback khi người dùng mới tham gia thông qua mạng lưới giới thiệu của bạn. Khoản đầu tư của họ sẽ nâng cao xếp hạng của bạn và bạn có thể nhận USDT hoặc tùy chọn xe theo xếp hạng của mình."
+      },
+      "mostPopular": "Phổ biến nhất",
+      "note": "Lưu ý: Phần thưởng hoàn tiền được phân phối tự động và có thể rút hoặc tái đầu tư khi cần thiết."
+    },
+    "tokenomics": {
+      "title": "Tokenomics",
+      "subtitle": "Hiểu về phân phối và kinh tế học của token GREEN",
+      "totalSupply": "Tổng cung: 1,000,000,000 GREEN",
+      "distribution": {
+        "title": "Phân phối Token",
+        "staking": "40% - Phần thưởng Staking",
+        "liquidity": "25% - Pool Thanh khoản",
+        "team": "15% - Đội ngũ & Phát triển",
+        "marketing": "10% - Marketing & Đối tác",
+        "community": "10% - Cộng đồng & Quản trị"
+      },
+      "burnMechanism": {
+        "title": "Cơ chế Đốt",
+        "description": "2% tất cả giao dịch được tự động đốt, giảm tổng cung theo thời gian và tăng giá trị token."
+      },
+      "stakingRewards": {
+        "title": "Phần thưởng Staking",
+        "description": "Phần thưởng hàng ngày phân phối cho người staking, với phần thưởng cao hơn cho thời gian staking dài hơn và số lượng lớn hơn."
+      }
+    },
+    "cta": {
+      "title": "Sẵn sàng bắt đầu?",
+      "subtitle": "Tham gia hàng nghìn người dùng đã kiếm phần thưởng với GreenDash",
+      "buyTokens": "Mua Token GREEN",
+      "learnMore": "Tìm hiểu thêm"
+    }
+  },
+  "roadmap": {
+    "title": "Lộ trình Phát triển",
+    "subtitle": "Hành trình của chúng tôi để cách mạng hóa staking",
+    "phase1": {
+      "title": "Giai đoạn 1: Nền tảng",
+      "description": "Nền tảng staking cốt lõi và các tính năng cơ bản"
+    },
+    "phase2": {
+      "title": "Giai đoạn 2: Mở rộng",
+      "description": "Tính năng nâng cao và ứng dụng di động"
+    },
+    "phase3": {
+      "title": "Giai đoạn 3: Đổi mới",
+      "description": "Thông tin chi tiết được hỗ trợ bởi AI và tích hợp DeFi"
+    }
+  },
+  "contact": {
+    "title": "Liên hệ Chúng tôi",
+    "subtitle": "Liên hệ với đội ngũ của chúng tôi để được hỗ trợ hoặc giải đáp thắc mắc",
+    "form": {
+      "name": "Tên của bạn",
+      "message": "Tin nhắn của bạn",
+      "send": "Gửi tin nhắn"
+    },
+    "email": "Để được hỗ trợ ngay lập tức, hãy gửi email cho chúng tôi tại:"
+  },
+  "testimonials": {
+    "title": "Người dùng của chúng tôi nói gì",
+    "subtitle": "Trải nghiệm thực tế từ các thành viên cộng đồng của chúng tôi",
+    "testimonial1": {
+      "quote": "GreenDash đã thay đổi chiến lược đầu tư của tôi. Phần thưởng hàng ngày thật tuyệt vời, và tôi thích hỗ trợ di chuyển bền vững!",
+      "name": "Sarah Johnson",
+      "role": "Nhà đầu tư sớm",
+      "duration": "6 tháng"
+    },
+    "testimonial2": {
+      "quote": "Tôi đã staking được 3 tháng và lợi nhuận thật tuyệt vời. Nền tảng dễ sử dụng và cộng đồng rất hỗ trợ.",
+      "name": "Michael Chen",
+      "role": "Nhà đầu tư bán lẻ",
+      "duration": "3 tháng"
+    },
+    "testimonial3": {
+      "quote": "Quyết định tốt nhất tôi đưa ra trong năm nay! GreenDash kết hợp lợi nhuận tuyệt vời với sứ mệnh có ý nghĩa. Rất khuyến khích!",
+      "name": "Emma Rodriguez",
+      "role": "Người ủng hộ bền vững",
+      "duration": "8 tháng"
+    },
+    "testimonial4": {
+      "quote": "Chương trình tiếp thị liên kết thật tuyệt vời. Tôi đang kiếm tiền từ cả staking và giới thiệu. Đây là tương lai của đầu tư!",
+      "name": "David Kim",
+      "role": "Đối tác tiếp thị liên kết",
+      "duration": "1 năm"
+    },
+    "testimonial5": {
+      "quote": "Nền tảng chuyên nghiệp với hoạt động minh bạch. Đội ngũ phản hồi nhanh và công nghệ vững chắc.",
+      "name": "Lisa Thompson",
+      "role": "Nhà đầu tư công nghệ",
+      "duration": "5 tháng"
+    }
+  }
+} 

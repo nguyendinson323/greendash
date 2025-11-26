@@ -1,0 +1,391 @@
+{
+  "hero": {
+    "title": "GreenDash",
+    "subtitle": "赋能可持续城市出行",
+    "description": "加入我们创新的质押平台，参与环保交通的未来。在赚取奖励的同时为更绿色的地球做出贡献。",
+    "cta": "立即开始",
+    "ctaPrimary": "立即开始",
+    "learnMore": "了解更多"
+  },
+  "staking": {
+    "title": "为更绿色的未来而质押",
+    "subtitle": "投资可持续出行，赚取每日奖励。我们的质押套餐提供有竞争力的回报，同时支持环保交通倡议。",
+    "investmentPackages": "投资套餐",
+    "egd": "EGD",
+    "usdt": "USDT",
+    "dailyReturn": "日收益率",
+    "totalEarning": "总收益",
+    "initialTokenPrice": "初始代币价格：",
+    "investmentNote": "投资金额和回报受市场条件和平台表现影响。"
+  },
+  "benefits": {
+    "title": "为什么选择GreenDash？",
+    "subtitle": "发现加入我们可持续出行生态系统的优势",
+    "benefit1": {
+      "title": "每日奖励",
+      "description": "从质押的代币中获得稳定的每日回报"
+    },
+    "benefit2": {
+      "title": "环保友好",
+      "description": "支持可持续交通倡议"
+    },
+    "benefit3": {
+      "title": "安全平台",
+      "description": "采用先进的区块链技术构建"
+    },
+    "benefit4": {
+      "title": "社区驱动",
+      "description": "加入不断增长的环保意识投资者社区"
+    }
+  },
+  "affiliateRanks": {
+    "title": "联盟等级与奖励",
+    "subtitle": "随着等级提升，解锁更高奖励和专属福利",
+    "volumeRequired": "所需交易量（弱腿）",
+    "reward": "奖励",
+    "bronze": {
+      "title": "青铜等级",
+      "requirements": "直接推荐：5人 | 团队交易量：$1,000",
+      "benefits": [
+        "直接推荐5%佣金",
+        "团队交易量2%佣金",
+        "基础支持服务"
+      ]
+    },
+    "silver": {
+      "title": "白银等级",
+      "requirements": "直接推荐：15人 | 团队交易量：$5,000",
+      "benefits": [
+        "直接推荐7%佣金",
+        "团队交易量3%佣金",
+        "优先支持服务",
+        "月度奖励"
+      ]
+    },
+    "gold": {
+      "title": "黄金等级",
+      "requirements": "直接推荐：30人 | 团队交易量：$15,000",
+      "benefits": [
+        "直接推荐10%佣金",
+        "团队交易量4%佣金",
+        "VIP支持服务",
+        "月度奖励",
+        "专属活动参与"
+      ]
+    },
+    "platinum": {
+      "title": "铂金等级",
+      "requirements": "直接推荐：50人 | 团队交易量：$50,000",
+      "benefits": [
+        "直接推荐12%佣金",
+        "团队交易量5%佣金",
+        "24/7 VIP支持",
+        "月度奖励",
+        "专属活动参与",
+        "个人账户经理"
+      ]
+    },
+    "diamond": {
+      "title": "钻石等级",
+      "requirements": "直接推荐：100人 | 团队交易量：$100,000",
+      "benefits": [
+        "直接推荐15%佣金",
+        "团队交易量6%佣金",
+        "24/7 VIP支持",
+        "月度奖励",
+        "专属活动参与",
+        "个人账户经理",
+        "定制奖励计划"
+      ]
+    },
+    "howItWorks": {
+      "title": "运作方式",
+      "point1": "交易量基于较弱腿计算，确保平衡增长",
+      "point2": "随着达到交易量里程碑，等级逐步提升",
+      "point3": "奖励包括现金奖金或豪华物品如电动汽车",
+      "point4": "更高等级解锁更好奖励和额外福利"
+    },
+    "benefits": {
+      "title": "福利",
+      "point1": "达到等级要求后立即获得奖励",
+      "point2": "豪华物品如比亚迪电动汽车",
+      "point3": "旅行奖励包括国际和豪华旅行",
+      "point4": "现金奖金从$500到$100,000不等"
+    },
+    "cta": {
+      "title": "准备开始赚钱了吗？",
+      "subtitle": "立即加入GreenDash，开始建立您的联盟网络，解锁这些惊人的奖励。",
+      "button": "立即开始"
+    }
+  },
+  "conclusion": {
+    "title": "准备开始您的绿色之旅了吗？",
+    "subtitle": "加入数千名已经在赚取奖励的同时对环境产生积极影响的用户",
+    "cta": "立即开始",
+    "button": "开始使用GreenDash"
+  },
+  "growthOpportunity": {
+    "title": "巨大的增长机会",
+    "subtitle": "城市出行市场正在经历前所未有的增长，GreenDash定位为占据重要份额",
+    "marketCap": "市值",
+    "ridesPerDay": "每日出行次数",
+    "ridesPerYear": "年度出行次数",
+    "marketCapture": "GreenDash旨在占据这个巨大市场的5%，代表$8.5B的机会",
+    "growthComparison": {
+      "title": "增长对比：Uber vs GreenDash",
+      "uberExample": {
+        "title": "Uber示例",
+        "initialInvestment": "初始投资",
+        "initialValue": "$1,000",
+        "tokenAmount": "1,000个代币，每个$1",
+        "currentValue": "当前价值",
+        "currentAmount": "$170,000",
+        "marketCap": "市值：$170B",
+        "totalReturn": "总回报",
+        "returnAmount": "170,000%"
+      },
+      "greenDashAdvantage": {
+        "title": "GreenDash优势",
+        "competitiveAdvantages": "竞争优势",
+        "advantage1": "更低的司机费用（10% vs 20-30%）",
+        "advantage2": "专注于电动汽车以实现可持续性",
+        "advantage3": "基于代币的社区利润分享",
+        "advantage4": "去中心化治理结构",
+        "initialTokenPrice": "初始代币价格",
+        "tokenPrice": "$0.01",
+        "startingPoint": "早期投资者的起点",
+        "growthPotential": "增长潜力",
+        "potential": "类似于Uber的轨迹",
+        "marketCapture": "目标5%市场份额"
+      },
+      "disclaimer": "过往表现不代表未来结果。投资有风险。"
+    },
+    "whyMoreAttractive": {
+      "title": "为什么GreenDash更有吸引力",
+      "subtitle": "我们的平台相比传统拼车服务提供显著优势",
+      "lowerFees": "更低的司机费用",
+      "affordableFares": "实惠的车费",
+      "profitSharing": "利润分享",
+      "conclusion": "GreenDash结合了Uber的增长潜力与可持续实践和社区福利，使其成为更有吸引力的投资机会。"
+    },
+    "marketStats": {
+      "title": "市场统计",
+      "urbanMobility": {
+        "value": "$500B+",
+        "label": "城市出行市场",
+        "trend": "年增长15%"
+      },
+      "evAdoption": {
+        "value": "25%",
+        "label": "电动汽车采用率",
+        "trend": "年增长8%"
+      },
+      "sustainableTransport": {
+        "value": "$200B+",
+        "label": "可持续交通",
+        "trend": "年增长20%"
+      }
+    },
+    "uberComparison": {
+      "title": "为什么选择GreenDash vs Uber？",
+      "advantages": [
+        "更高的利润率（25-30% vs 5-10%）",
+        "可持续的商业模式",
+        "基于代币的奖励系统",
+        "社区所有权结构",
+        "更低的运营成本",
+        "更快的市场扩张"
+      ]
+    },
+    "disclaimer": "过往表现不代表未来结果。投资有风险。"
+  },
+  "marketOpportunity": {
+    "title": "市场机会",
+    "subtitle": "发现不断发展的城市出行格局中的巨大潜力",
+    "opportunities": [
+      {
+        "title": "电动汽车革命",
+        "description": "电动汽车快速采用创造新的出行解决方案",
+        "stats": "市场年增长25%",
+        "trend": "上升"
+      },
+      {
+        "title": "智慧城市基础设施",
+        "description": "城市投资智能交通系统",
+        "stats": "2030年前投资$2.5T",
+        "trend": "上升"
+      },
+      {
+        "title": "可持续交通",
+        "description": "对环保出行选项的需求不断增长",
+        "stats": "40%消费者偏好绿色选项",
+        "trend": "上升"
+      },
+      {
+        "title": "微出行解决方案",
+        "description": "最后一公里出行变得至关重要",
+        "stats": "2030年市场价值$200B",
+        "trend": "上升"
+      }
+    ],
+    "marketStats": {
+      "title": "市场统计",
+      "values": [
+        { "value": "$500B+", "label": "城市出行市场" },
+        { "value": "25%", "label": "年增长率" },
+        { "value": "2.5B", "label": "2050年城市人口" },
+        { "value": "$2.5T", "label": "智慧城市投资" }
+      ],
+      "trends": [
+        { "label": "电动汽车采用", "trend": "快速增长" },
+        { "label": "可持续性", "trend": "需求增长" },
+        { "label": "技术", "trend": "快速进步" },
+        { "label": "投资", "trend": "强劲流入" }
+      ]
+    },
+    "cta": "探索机会"
+  },
+  "token": {
+    "title": "GREEN代币",
+    "subtitle": "为GreenDash生态系统提供动力的原生实用代币",
+    "tokenDetails": {
+      "symbol": "GREEN",
+      "totalSupply": "1,000,000,000",
+      "decimals": "18",
+      "price": "当前价格：$0.01"
+    },
+    "loading": "正在加载代币信息...",
+    "priceTBD": "价格待定",
+    "tokenUtilities": {
+      "title": "代币功能",
+      "stakeAndEarn": {
+        "title": "质押与赚取",
+        "description": "锁定GREEN代币赚取每日奖励并参与可持续增长。"
+      },
+      "governance": {
+        "title": "治理",
+        "description": "对提案进行投票并帮助塑造GreenDash生态系统的未来。"
+      },
+      "trade": {
+        "title": "交易",
+        "description": "在主要去中心化交易所买卖或交换GREEN代币。"
+      },
+      "supportGreenProjects": {
+        "title": "支持绿色项目",
+        "description": "资助环保倡议并跟踪您的积极影响。"
+      }
+    },
+    "cashback": {
+      "title": "返现奖励",
+      "directCashback": {
+        "title": "直接返现",
+        "description": "从每个直接推荐的投资中获得15%的返现。例如：推荐投资$1,000的人，您立即获得$150 USDT。"
+      },
+      "networkCashback": {
+        "title": "网络返现",
+        "description": "从您推荐网络中的投资产生的费用中获得百分比，最多9级深度（7.5, 4%, 3%, 2.5%, 2%, 1%, 0.75%, 0.5%）。例如：3级推荐产生$10,000，您获得$400 USDT。"
+      },
+      "universalCashback": {
+        "title": "通用返现",
+        "description": "平台中所有投资产生的费用的10%分配给所有EGD代币持有者。例如：$1,000,000费用 = $100,000在持有者中分享。"
+      },
+      "performanceCashback": {
+        "title": "绩效返现",
+        "description": "通过达到投资或出行量目标来提升您的收益。每周：$10,000 = $100 USDT，$50,000 = $500 USDT。每月：$100,000 = $1,000 USDT。"
+      },
+      "viralCashback": {
+        "title": "病毒式返现",
+        "description": "当新用户通过您的推荐网络加入时获得额外返现。他们的投资将提升您的等级，您可以根据等级获得USDT或车辆选项。"
+      },
+      "mostPopular": "最受欢迎",
+      "note": "注意：返现奖励会自动分配，可以根据需要提取或重新投资。"
+    },
+    "tokenomics": {
+      "title": "代币经济学",
+      "subtitle": "了解 GREEN 代币的分配和经济学",
+      "totalSupply": "总供应量：1,000,000,000 GREEN",
+      "distribution": {
+        "title": "代币分配",
+        "staking": "40% - 质押奖励",
+        "liquidity": "25% - 流动性池",
+        "team": "15% - 团队和开发",
+        "marketing": "10% - 营销和合作",
+        "community": "10% - 社区和治理"
+      },
+      "burnMechanism": {
+        "title": "销毁机制",
+        "description": "所有交易的 2% 会自动销毁，随着时间推移减少总供应量并增加代币价值。"
+      },
+      "stakingRewards": {
+        "title": "质押奖励",
+        "description": "每日奖励分配给质押者，质押时间更长和金额更大的质押者获得更高奖励。"
+      }
+    },
+    "cta": {
+      "title": "准备开始了吗？",
+      "subtitle": "加入数千名已经在GreenDash赚取奖励的用户",
+      "buyTokens": "购买GREEN代币",
+      "learnMore": "了解更多"
+    }
+  },
+  "roadmap": {
+    "title": "发展路线图",
+    "subtitle": "我们革新质押的旅程",
+    "phase1": {
+      "title": "第一阶段：基础",
+      "description": "核心质押平台和基本功能"
+    },
+    "phase2": {
+      "title": "第二阶段：扩展",
+      "description": "高级功能和移动应用"
+    },
+    "phase3": {
+      "title": "第三阶段：创新",
+      "description": "AI驱动的洞察和DeFi集成"
+    }
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "联系我们的团队获取支持或咨询",
+    "form": {
+      "name": "您的姓名",
+      "message": "您的留言",
+      "send": "发送留言"
+    },
+    "email": "如需即时支持，请发送邮件至："
+  },
+  "testimonials": {
+    "title": "用户评价",
+    "subtitle": "来自我们社区成员的真实体验",
+    "testimonial1": {
+      "quote": "GreenDash改变了我的投资策略。每日奖励令人难以置信，我喜欢支持可持续出行！",
+      "name": "Sarah Johnson",
+      "role": "早期投资者",
+      "duration": "6个月"
+    },
+    "testimonial2": {
+      "quote": "我已经质押了3个月，回报令人惊叹。平台用户友好，社区非常支持。",
+      "name": "Michael Chen",
+      "role": "零售投资者",
+      "duration": "3个月"
+    },
+    "testimonial3": {
+      "quote": "今年我做的最好的决定！GreenDash结合了巨大回报和有意义的使命。强烈推荐！",
+      "name": "Emma Rodriguez",
+      "role": "可持续性倡导者",
+      "duration": "8个月"
+    },
+    "testimonial4": {
+      "quote": "联盟计划太棒了。我从质押和推荐中都赚到了钱。这是投资的未来！",
+      "name": "David Kim",
+      "role": "联盟合作伙伴",
+      "duration": "1年"
+    },
+    "testimonial5": {
+      "quote": "专业的平台，运营透明。团队响应迅速，技术扎实。",
+      "name": "Lisa Thompson",
+      "role": "技术投资者",
+      "duration": "5个月"
+    }
+  }
+} 

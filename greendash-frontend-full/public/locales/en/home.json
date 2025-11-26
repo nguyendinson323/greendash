@@ -1,0 +1,391 @@
+{
+  "hero": {
+    "title": "GreenDash",
+    "subtitle": "Empowering Sustainable Urban Mobility",
+    "description": "Join the future of eco-friendly transportation with our innovative staking platform. Earn rewards while contributing to a greener planet.",
+    "cta": "Get Started",
+    "ctaPrimary": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "staking": {
+    "title": "Staking for a Greener Future",
+    "subtitle": "Invest in sustainable mobility and earn daily rewards. Our staking packages offer competitive returns while supporting eco-friendly transportation initiatives.",
+    "investmentPackages": "Investment Packages",
+    "egd": "EGD",
+    "usdt": "USDT",
+    "dailyReturn": "Daily Return",
+    "totalEarning": "Total Earning",
+    "initialTokenPrice": "Initial Token Price:",
+    "investmentNote": "Investment amounts and returns are subject to market conditions and platform performance."
+  },
+  "benefits": {
+    "title": "Why Choose GreenDash?",
+    "subtitle": "Discover the advantages of joining our sustainable mobility ecosystem",
+    "benefit1": {
+      "title": "Daily Rewards",
+      "description": "Earn consistent daily returns on your staked tokens"
+    },
+    "benefit2": {
+      "title": "Eco-Friendly",
+      "description": "Support sustainable transportation initiatives"
+    },
+    "benefit3": {
+      "title": "Secure Platform",
+      "description": "Built with advanced blockchain technology"
+    },
+    "benefit4": {
+      "title": "Community Driven",
+      "description": "Join a growing community of eco-conscious investors"
+    }
+  },
+  "affiliateRanks": {
+    "title": "Affiliate Ranks & Rewards",
+    "subtitle": "Unlock higher rewards and exclusive benefits as you climb the ranks",
+    "volumeRequired": "Volume Required (Weak Leg)",
+    "reward": "Reward",
+    "bronze": {
+      "title": "Bronze Rank",
+      "requirements": "Direct referrals: 5 | Team volume: $1,000",
+      "benefits": [
+        "5% commission on direct referrals",
+        "2% commission on team volume",
+        "Basic support access"
+      ]
+    },
+    "silver": {
+      "title": "Silver Rank",
+      "requirements": "Direct referrals: 15 | Team volume: $5,000",
+      "benefits": [
+        "7% commission on direct referrals",
+        "3% commission on team volume",
+        "Priority support access",
+        "Monthly bonus rewards"
+      ]
+    },
+    "gold": {
+      "title": "Gold Rank",
+      "requirements": "Direct referrals: 30 | Team volume: $15,000",
+      "benefits": [
+        "10% commission on direct referrals",
+        "4% commission on team volume",
+        "VIP support access",
+        "Monthly bonus rewards",
+        "Exclusive events access"
+      ]
+    },
+    "platinum": {
+      "title": "Platinum Rank",
+      "requirements": "Direct referrals: 50 | Team volume: $50,000",
+      "benefits": [
+        "12% commission on direct referrals",
+        "5% commission on team volume",
+        "24/7 VIP support",
+        "Monthly bonus rewards",
+        "Exclusive events access",
+        "Personal account manager"
+      ]
+    },
+    "diamond": {
+      "title": "Diamond Rank",
+      "requirements": "Direct referrals: 100 | Team volume: $100,000",
+      "benefits": [
+        "15% commission on direct referrals",
+        "6% commission on team volume",
+        "24/7 VIP support",
+        "Monthly bonus rewards",
+        "Exclusive events access",
+        "Personal account manager",
+        "Custom reward programs"
+      ]
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "point1": "Volume is calculated based on your weaker leg to ensure balanced growth",
+      "point2": "Ranks are achieved progressively as you reach volume milestones",
+      "point3": "Rewards include cash bonuses or luxury items like electric vehicles",
+      "point4": "Higher ranks unlock better rewards and additional benefits"
+    },
+    "benefits": {
+      "title": "Benefits",
+      "point1": "Immediate rewards upon reaching rank requirements",
+      "point2": "Luxury items like electric vehicles from BYD",
+      "point3": "Travel rewards including international and luxury trips",
+      "point4": "Cash bonuses ranging from $500 to $100,000"
+    },
+    "cta": {
+      "title": "Ready to Start Earning?",
+      "subtitle": "Join GreenDash today and start building your affiliate network to unlock these amazing rewards.",
+      "button": "Get Started Now"
+    }
+  },
+  "conclusion": {
+    "title": "Ready to Start Your Green Journey?",
+    "subtitle": "Join thousands of users already earning rewards while making a positive impact on the environment",
+    "cta": "Get Started Now",
+    "button": "Get Started with GreenDash"
+  },
+  "growthOpportunity": {
+    "title": "Massive Growth Opportunity",
+    "subtitle": "The urban mobility market is experiencing unprecedented growth, and GreenDash is positioned to capture a significant share",
+    "marketCap": "Market Cap",
+    "ridesPerDay": "Rides per Day",
+    "ridesPerYear": "Rides per Year",
+    "marketCapture": "GreenDash aims to capture 5% of this massive market, representing a $8.5B opportunity",
+    "growthComparison": {
+      "title": "Growth Comparison: Uber vs GreenDash",
+      "uberExample": {
+        "title": "Uber Example",
+        "initialInvestment": "Initial Investment",
+        "initialValue": "$1,000",
+        "tokenAmount": "1,000 tokens at $1 each",
+        "currentValue": "Current Value",
+        "currentAmount": "$170,000",
+        "marketCap": "Market cap: $170B",
+        "totalReturn": "Total Return",
+        "returnAmount": "170,000%"
+      },
+      "greenDashAdvantage": {
+        "title": "GreenDash Advantage",
+        "competitiveAdvantages": "Competitive Advantages",
+        "advantage1": "Lower driver fees (10% vs 20-30%)",
+        "advantage2": "Electric vehicle focus for sustainability",
+        "advantage3": "Token-based profit sharing with community",
+        "advantage4": "Decentralized governance structure",
+        "initialTokenPrice": "Initial Token Price",
+        "tokenPrice": "$0.01",
+        "startingPoint": "Starting point for early investors",
+        "growthPotential": "Growth Potential",
+        "potential": "Similar to Uber's trajectory",
+        "marketCapture": "Targeting 5% market share"
+      },
+      "disclaimer": "Past performance does not guarantee future results. Investment involves risk."
+    },
+    "whyMoreAttractive": {
+      "title": "Why GreenDash is More Attractive",
+      "subtitle": "Our platform offers significant advantages over traditional ride-sharing services",
+      "lowerFees": "Lower Driver Fees",
+      "affordableFares": "Affordable Fares",
+      "profitSharing": "Profit Sharing",
+      "conclusion": "GreenDash combines the growth potential of Uber with sustainable practices and community benefits, making it a more attractive investment opportunity."
+    },
+    "marketStats": {
+      "title": "Market Statistics",
+      "urbanMobility": {
+        "value": "$500B+",
+        "label": "Urban Mobility Market",
+        "trend": "+15% annually"
+      },
+      "evAdoption": {
+        "value": "25%",
+        "label": "EV Adoption Rate",
+        "trend": "+8% annually"
+      },
+      "sustainableTransport": {
+        "value": "$200B+",
+        "label": "Sustainable Transport",
+        "trend": "+20% annually"
+      }
+    },
+    "uberComparison": {
+      "title": "Why GreenDash vs Uber?",
+      "advantages": [
+        "Higher profit margins (25-30% vs 5-10%)",
+        "Sustainable business model",
+        "Token-based rewards system",
+        "Community ownership structure",
+        "Lower operational costs",
+        "Faster market expansion"
+      ]
+    },
+    "disclaimer": "Past performance does not guarantee future results. Investment involves risk."
+  },
+  "marketOpportunity": {
+    "title": "Market Opportunities",
+    "subtitle": "Discover the vast potential in the evolving urban mobility landscape",
+    "opportunities": [
+      {
+        "title": "Electric Vehicle Revolution",
+        "description": "Rapid adoption of EVs creating new mobility solutions",
+        "stats": "Market growing at 25% annually",
+        "trend": "Upward"
+      },
+      {
+        "title": "Smart City Infrastructure",
+        "description": "Cities investing in intelligent transportation systems",
+        "stats": "$2.5T investment by 2030",
+        "trend": "Upward"
+      },
+      {
+        "title": "Sustainable Transportation",
+        "description": "Growing demand for eco-friendly mobility options",
+        "stats": "40% of consumers prefer green options",
+        "trend": "Upward"
+      },
+      {
+        "title": "Micro-Mobility Solutions",
+        "description": "Last-mile transportation becoming essential",
+        "stats": "Market value $200B by 2030",
+        "trend": "Upward"
+      }
+    ],
+    "marketStats": {
+      "title": "Market Statistics",
+      "values": [
+        { "value": "$500B+", "label": "Urban Mobility Market" },
+        { "value": "25%", "label": "Annual Growth Rate" },
+        { "value": "2.5B", "label": "Urban Population by 2050" },
+        { "value": "$2.5T", "label": "Smart City Investment" }
+      ],
+      "trends": [
+        { "label": "EV Adoption", "trend": "Rapidly Increasing" },
+        { "label": "Sustainability", "trend": "Growing Demand" },
+        { "label": "Technology", "trend": "Advancing Quickly" },
+        { "label": "Investment", "trend": "Strong Inflow" }
+      ]
+    },
+    "cta": "Explore Opportunities"
+  },
+  "token": {
+    "title": "GREEN Token",
+    "subtitle": "The native utility token powering the GreenDash ecosystem",
+    "tokenDetails": {
+      "symbol": "GREEN",
+      "totalSupply": "1,000,000,000",
+      "decimals": "18",
+      "price": "Current Price: $0.01"
+    },
+    "loading": "Loading token information...",
+    "priceTBD": "Price TBD",
+    "tokenUtilities": {
+      "title": "Token Utilities",
+      "stakeAndEarn": {
+        "title": "Stake & Earn",
+        "description": "Lock GREEN tokens to earn daily rewards and participate in sustainable growth."
+      },
+      "governance": {
+        "title": "Governance",
+        "description": "Vote on proposals and help shape the future of the GreenDash ecosystem."
+      },
+      "trade": {
+        "title": "Trade",
+        "description": "Buy, sell, or swap GREEN tokens on major decentralized exchanges."
+      },
+      "supportGreenProjects": {
+        "title": "Support Green Projects",
+        "description": "Fund eco-friendly initiatives and track your positive impact."
+      }
+    },
+    "cashback": {
+      "title": "Cashback Rewards",
+      "directCashback": {
+        "title": "Direct Cashback",
+        "description": "Earn 15% of the amount invested by each direct referral. Example: Refer someone who invests $1,000, you receive $150 USDT instantly."
+      },
+      "networkCashback": {
+        "title": "Network Cashback",
+        "description": "Earn a percentage of the fees generated from investments within your referral network, up to 9 levels deep (7.5, 4%, 3%, 2.5%, 2%, 1%, 0.75%, 0.5%). Example: Level 3 referrals generate $10,000, you earn $400 USDT."
+      },
+      "universalCashback": {
+        "title": "Universal Cashback",
+        "description": "10% of the fees from ALL investments in the platform are distributed among all EGD token holders. Example: $1,000,000 in fees = $100,000 shared among holders."
+      },
+      "performanceCashback": {
+        "title": "Performance Cashback",
+        "description": "Boost your earnings by reaching investment or ride volume targets. Weekly: $10,000 = $100 USDT, $50,000 = $500 USDT. Monthly: $100,000 = $1,000 USDT."
+      },
+      "viralCashback": {
+        "title": "Viral Cashback",
+        "description": "Earn extra cashback when new users join through your referral network. Their investment will raise your ranking and you can get USDT or vehicle option according to your ranking."
+      },
+      "mostPopular": "Most Popular",
+      "note": "Note: Cashback rewards are distributed automatically and can be withdrawn or reinvested as needed."
+    },
+    "tokenomics": {
+      "title": "Tokenomics",
+      "subtitle": "Understanding the GREEN token distribution and economics",
+      "totalSupply": "Total Supply: 1,000,000,000 GREEN",
+      "distribution": {
+        "title": "Token Distribution",
+        "staking": "40% - Staking Rewards",
+        "liquidity": "25% - Liquidity Pool",
+        "team": "15% - Team & Development",
+        "marketing": "10% - Marketing & Partnerships",
+        "community": "10% - Community & Governance"
+      },
+      "burnMechanism": {
+        "title": "Burn Mechanism",
+        "description": "2% of all transactions are automatically burned, reducing total supply over time and increasing token value."
+      },
+      "stakingRewards": {
+        "title": "Staking Rewards",
+        "description": "Daily rewards distributed to stakers, with higher rewards for longer staking periods and larger amounts."
+      }
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "subtitle": "Join thousands of users already earning rewards with GreenDash",
+      "buyTokens": "Buy GREEN Tokens",
+      "learnMore": "Learn More"
+    }
+  },
+  "roadmap": {
+    "title": "Development Roadmap",
+    "subtitle": "Our journey to revolutionize staking",
+    "phase1": {
+      "title": "Phase 1: Foundation",
+      "description": "Core staking platform and basic features"
+    },
+    "phase2": {
+      "title": "Phase 2: Expansion",
+      "description": "Advanced features and mobile app"
+    },
+    "phase3": {
+      "title": "Phase 3: Innovation",
+      "description": "AI-powered insights and DeFi integration"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with our team for support or inquiries",
+    "form": {
+      "name": "Your Name",
+      "message": "Your Message",
+      "send": "Send Message"
+    },
+    "email": "For immediate support, email us at:"
+  },
+  "testimonials": {
+    "title": "What Our Users Say",
+    "subtitle": "Real experiences from our community members",
+    "testimonial1": {
+      "quote": "GreenDash has transformed my investment strategy. The daily rewards are incredible, and I love supporting sustainable mobility!",
+      "name": "Sarah Johnson",
+      "role": "Early Investor",
+      "duration": "6 months"
+    },
+    "testimonial2": {
+      "quote": "I've been staking for 3 months and the returns are amazing. The platform is user-friendly and the community is supportive.",
+      "name": "Michael Chen",
+      "role": "Retail Investor",
+      "duration": "3 months"
+    },
+    "testimonial3": {
+      "quote": "Best decision I made this year! GreenDash combines great returns with a meaningful mission. Highly recommended!",
+      "name": "Emma Rodriguez",
+      "role": "Sustainability Advocate",
+      "duration": "8 months"
+    },
+    "testimonial4": {
+      "quote": "The affiliate program is fantastic. I'm earning both from staking and referrals. This is the future of investing!",
+      "name": "David Kim",
+      "role": "Affiliate Partner",
+      "duration": "1 year"
+    },
+    "testimonial5": {
+      "quote": "Professional platform with transparent operations. The team is responsive and the technology is solid.",
+      "name": "Lisa Thompson",
+      "role": "Tech Investor",
+      "duration": "5 months"
+    }
+  }
+} 
